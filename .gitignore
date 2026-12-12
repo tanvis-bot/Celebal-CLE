@@ -22,3 +22,5 @@ Week-01-SQL/data/raw/*.csv
 Week-02-Python/data/raw/*
 !Week-02-Python/data/raw/.gitkeep
 Week-02-Python/data/processed/*.parquet
+# Week 4 datasets
+Week-04-Code-Design/data/processed/*.parquet
